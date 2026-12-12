@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 412｜Bright Linework Guide: keeps the photograph in the upper half and turns its subject and characteristic objects into a Japanese editorial illustration in the lower half. Rounded, uniform-weight black outlines shape simplified forms arranged frontally on a flat-coloured band; hard-edged fills, white spaces inside the lines and small touches of vivid colour keep the drawing clear. A thin rounded frame, a large geometric title, leader-line labels, tiny vertical side text and an exhibit caption organise the design, with the subject overlapping the title's feet. Colours come from the photograph in a high-key, vivid palette with strong black-and-white contrast. Text may be in any language; Chinese is in simplified characters. Outputs PNG top-bottom comparisons or design-only images from one photo or a folder. Use when the user invokes xxd-panel-412 or asks for a bright monoline guide-map illustration with a framed title and labels from a photo.",
+  "short_description": "明线导览：把照片主体化为圆润黑线插画，配上粗标题与引线标签",
+  "zh-CN": {
+    "name": "明线导览",
+    "tagline": "把照片主体化为圆润的黑线插画，配上醒目的标题与导览标签。",
+    "look": "上半保留原照片的真实摄影风貌。下半以明亮中性白底呈现主体与典型物件，概括成圆润简笔大形，平视排在一条平涂横带上；圆头等粗黑线撑起形状，不画明暗，线内留白，鲜色只点在小物件上。细黑圆角框围住下方画面，左上放粗壮的几何块状标题，主体压住标题字脚，旁边用引线标注，框外两侧有竖排微字，框下是一行展签注释。",
+    "traits": [
+      "圆头等粗黑线",
+      "平涂横带",
+      "粗壮几何标题",
+      "引线小标签",
+      "细黑圆角框"
+    ],
+    "good": [
+      "主体和典型物件轮廓清楚的照片：一只水母、一只鹦鹉、一盏纸灯笼",
+      "物件较少、能概括成几种圆润大形的场景：一片郁金香田、一架风车",
+      "色彩明亮鲜活、适合用少量小物件点色的照片：风筝、风车花"
+    ],
+    "poor": [
+      "主体细碎复杂、难以概括成简笔大形的照片：密集机械零件、缠绕细线",
+      "必须保留柔和明暗渐变或逼真质感的需求",
+      "不适合标题、引线标签和展签注释的内容"
+    ]
+  },
+  "en": {
+    "name": "Bright Linework Guide",
+    "tagline": "Turns a photo's subject into rounded black-line art with a bold title and guide labels.",
+    "look": "The upper half keeps the photograph's true photographic look. On a bright neutral white ground below, the subject and characteristic objects become rounded, minimal large shapes, lined up frontally on a flat-coloured band. Round-capped, uniform black lines hold their forms without shading; white remains inside the lines, with vivid colour reserved for small objects. A thin black rounded frame encloses the lower design, with a heavy geometric title at the upper left and the subject overlapping its letter feet. Leader-line labels point to the subject, tiny vertical text runs outside both sides, and one exhibit caption sits below the frame.",
+    "traits": [
+      "Rounded uniform black lines",
+      "Flat-coloured band",
+      "Heavy geometric title",
+      "Leader-line labels",
+      "Thin rounded frame"
+    ],
+    "good": [
+      "Photos with a clear subject and characteristic objects: a jellyfish, a parrot, paper lanterns",
+      "Scenes that reduce to a few rounded large shapes: a tulip field, a windmill",
+      "Bright, vivid photos suited to small colour accents: a kite, a pinwheel"
+    ],
+    "poor": [
+      "Subjects too intricate to simplify into minimal large shapes: dense machinery, tangled wires",
+      "Requests to keep soft tonal shading or realistic surface detail",
+      "Content that cannot suit a title, leader-line labels and an exhibit caption"
+    ]
+  },
+  "ja": {
+    "name": "明線の案内図",
+    "tagline": "写真の主体を丸みのある黒線画にし、太い題字と案内ラベルを添えます。",
+    "look": "上半分には写真本来の写真的な印象が残ります。下半分は明るいニュートラルな白地に、主体と特徴的な物を丸みのある簡潔な大きな形にまとめ、正面から見たように一色の帯の上へ並べます。丸い端の均一な太さの黒線で形を描き、陰影は付けず、線の中に白を残し、小物だけに鮮やかな色を添えます。細い黒の角丸枠の内側、左上には太い幾何学的なブロック体の題字が置かれ、主体が文字の下端に重なります。引き出し線のラベルが主体を示し、枠の外側両脇には小さな縦書き、枠の下には展示ラベル風の説明が一行入ります。",
+    "traits": [
+      "丸みのある均一な黒線",
+      "一色の横帯",
+      "太い幾何学的な題字",
+      "引き出し線のラベル",
+      "細い角丸枠"
+    ],
+    "good": [
+      "主体と特徴的な物の輪郭が分かりやすい写真：クラゲ、オウム、紙灯籠",
+      "丸みのある大きな形にまとめやすい場面：チューリップ畑、風車",
+      "鮮やかな写真で、小物に色を添えやすいもの：凧、風車のおもちゃ"
+    ],
+    "poor": [
+      "細部が多く、簡潔な大きな形にまとめにくい被写体：密集した機械、絡まった線",
+      "柔らかな陰影や写実的な質感を残したい場合",
+      "題字や引き出し線のラベル、展示ラベル風の説明を載せにくい内容"
+    ]
+  },
+  "ko": {
+    "name": "밝은 선 안내도",
+    "tagline": "사진 속 주체를 둥근 검은 선 그림으로 바꾸고 굵은 제목과 안내 라벨을 더합니다.",
+    "look": "위쪽 절반에는 사진의 실제 촬영 느낌이 남습니다. 아래쪽은 밝고 중성적인 흰 바탕에 주체와 대표적인 물건을 둥글고 단순한 큰 형태로 정리해, 정면에서 본 모습처럼 단색 띠 위에 나란히 놓습니다. 둥근 끝의 일정한 굵기의 검은 선으로 형태를 잡고 명암은 그리지 않으며, 선 안에는 흰 부분을 남기고 작은 물건에만 선명한 색을 더합니다. 아래 디자인은 가는 검은색 둥근 모서리 테두리로 둘러싸고, 왼쪽 위에는 굵은 기하학적 블록 제목을 둡니다. 주체가 제목 글자의 아랫부분과 겹치고, 주체 옆에는 연결선 라벨이 붙으며, 테두리 양옆 바깥에는 작은 세로 글씨가, 테두리 아래에는 전시 설명 한 줄이 놓입니다.",
+    "traits": [
+      "둥글고 일정한 검은 선",
+      "단색 가로 띠",
+      "굵은 기하학적 제목",
+      "연결선 라벨",
+      "가는 둥근 테두리"
+    ],
+    "good": [
+      "주체와 대표 물건의 윤곽이 뚜렷한 사진: 해파리, 앵무새, 종이 등",
+      "둥근 큰 형태 몇 개로 정리하기 좋은 장면: 튤립 밭, 풍차",
+      "작은 물건에 선명한 색을 넣기 좋은 밝은 사진: 연, 바람개비"
+    ],
+    "poor": [
+      "간결한 큰 형태로 줄이기 어려운 복잡한 대상: 빽빽한 기계, 엉킨 전선",
+      "부드러운 명암이나 사실적인 표면 질감을 유지해야 하는 경우",
+      "제목과 연결선 라벨, 전시 설명을 배치하기 어려운 내용"
+    ]
+  },
+  "ar": {
+    "name": "دليل الخطوط المشرقة",
+    "tagline": "يحوّل العنصر في الصورة إلى رسم بخطوط سوداء مستديرة، مع عنوان بارز وتسميات إرشادية.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي الحقيقي للصورة. وفي النصف السفلي، تظهر العناصر الأساسية والأشياء المميزة على أرضية بيضاء محايدة ومضيئة، مبسطة إلى أشكال كبيرة مستديرة مصطفة من الأمام فوق شريط بلون مسطح. ترسمها خطوط سوداء مستديرة الأطراف وموحدة السماكة، بلا تظليل، مع مساحات بيضاء داخل الخطوط ولمسات زاهية على الأشياء الصغيرة وحدها. يحيط بالتصميم إطار أسود رفيع بزوايا مستديرة، وفي أعلاه يساراً عنوان هندسي عريض تتداخل معه العناصر عند أسفل الحروف. تشير خطوط إرشادية إلى العناصر، وتمتد كتابة رأسية صغيرة خارج جانبي الإطار، وتحته سطر توضيحي على هيئة بطاقة معرض.",
+    "traits": [
+      "خطوط سوداء مستديرة موحدة",
+      "شريط بلون مسطح",
+      "عنوان هندسي عريض",
+      "تسميات بخطوط إرشادية",
+      "إطار رفيع مستدير الزوايا"
+    ],
+    "good": [
+      "صور ذات عنصر واضح وأشياء مميزة: قنديل بحر، ببغاء، فوانيس ورقية",
+      "مشاهد يمكن تبسيطها إلى أشكال كبيرة مستديرة قليلة: حقل زهور التوليب، طاحونة هواء",
+      "صور زاهية تناسبها لمسات لونية على الأشياء الصغيرة: طائرة ورقية، دولاب هواء ورقي"
+    ],
+    "poor": [
+      "عناصر شديدة التعقيد يصعب اختزالها إلى أشكال كبيرة بسيطة: آلات مكتظة، أسلاك متشابكة",
+      "طلب الإبقاء على التظليل اللوني الناعم أو الملمس الواقعي",
+      "محتوى لا يناسبه عنوان وتسميات إرشادية وسطر توضيحي كالبطاقة"
+    ]
+  }
+}
